@@ -79,7 +79,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aissa-bs&theme=tokyo-night&hide_border=true&radius=12&area=true" alt="Contribution graph" width="95%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aissa-bs/aissa-bs/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aissa-bs/aissa-bs/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/aissa-bs/aissa-bs/output/github-contribution-grid-snake-dark.svg" width="95%" />
+  </picture>
 </p>
 
 <!-- ===================== FOOTER ===================== -->
