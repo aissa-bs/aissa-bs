@@ -1,27 +1,88 @@
-<h1 align="center">Hi 👋, I'm BENSADIA AISSA </h1>
-<h3 align="center">A passionate MOBILE / FullStack Developer  | Graphic Designer </h3>
-</br>
-</br>
-</br>
-
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
-
-
-- 📫 You can reach me at **aissabensadia2@gmail.com**
-  
-- 🌍 I'm based in Algeria
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dz.linkedin.com/in/aissa-bensadia-4864a8224" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aissa-bensadia" height="30" width="40" /></a>
+<!-- ===================== HEADER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Aissa%20Bensadia&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="header" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
+<p align="center">
+  <a href="https://github.com/aissa-bs">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Mobile+Developer+%F0%9F%93%B1;Full-Stack+Developer+%F0%9F%92%BB;Graphic+Designer+%F0%9F%8E%A8;Building+apps+with+Flutter+%26+React" alt="Typing SVG" />
+  </a>
+</p>
 
+<p align="center">
+  <a href="mailto:aissabensadia2@gmail.com"><img src="https://img.shields.io/badge/Email-aissabensadia2%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://dz.linkedin.com/in/aissa-bensadia-4864a8224"><img src="https://img.shields.io/badge/LinkedIn-Aissa%20Bensadia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Algeria%20🇩🇿-006233?style=for-the-badge" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=aissa-bs&style=for-the-badge&color=38BDF8&label=Profile+Views" alt="Profile views" />
+</p>
 
-[![My Skills](https://skillicons.dev/icons?i=py,js,flutter,dart,flask,git,github,gradle,graphql,html,ai,latex,mysql,nodejs,npm,postman,postgres,firebase,figma,css,docker,java,apollo,c,cpp,react,&theme=light)](https://skillicons.dev)
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aissa-bs&show_icons=true&locale=en&layout=compact" alt="aissa-bs" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aissa-bs&show_icons=true&locale=en" alt="aissa-bs" /></p>
+<!-- ===================== ABOUT ===================== -->
+## 🧑‍💻 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aissa-bs&" alt="aissabs" /></p>
+<img align="right" alt="coding" width="380" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+
+- 📱 I build **cross-platform mobile apps** with Flutter & Dart
+- 🌐 I build **full-stack web apps**: React on the front, Node.js / Flask on the back
+- 🎨 I also do **graphic and UI design** in Figma & Illustrator
+- 🌱 Always learning and open to new collaborations
+- 📫 Reach me at **aissabensadia2@gmail.com**
+- 🌍 Based in **Algeria**
+
+<br clear="right"/>
+
+---
+
+<!-- ===================== TECH STACK ===================== -->
+## 🛠️ Tech Stack
+
+<table>
+  <tr>
+    <td align="center" width="170"><b>💬 Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,js,java,dart,c,cpp&theme=dark" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>📱 Mobile & Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,react,html,css&theme=dark" alt="Mobile and Frontend" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>⚙️ Backend & APIs</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,flask,graphql,apollo,postman&theme=dark" alt="Backend and APIs" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🗄️ Databases & Cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,firebase&theme=dark" alt="Databases and Cloud" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧰 DevOps & Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,docker,gradle,npm,latex&theme=dark" alt="DevOps and Tools" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🎨 Design</b></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,ai&theme=dark" alt="Design" /></td>
+  </tr>
+</table>
+
+---
+
+<!-- ===================== STATS ===================== -->
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aissa-bs&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=aissa-bs&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=aissa-bs&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aissa-bs&theme=tokyo-night&hide_border=true&radius=12&area=true" alt="Contribution graph" width="95%" />
+</p>
+
+<!-- ===================== FOOTER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer" />
+</p>
