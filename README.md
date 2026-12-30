@@ -1,12 +1,10 @@
 <div align="center">
 
-<a href="https://aissa-bs.github.io/portfolio-aissa-dev/"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=15171C&height=220&text=Aissa%20Bensadia&fontSize=78&fontColor=F4F5F7&fontAlignY=44&desc=I%20design%20it,%20then%20I%20build%20it.&descSize=22&descAlignY=74&animation=fadeIn" alt="Aissa Bensadia: I design it, then I build it." /></a>
+<a href="https://aissa-bs.github.io/portfolio-aissa-dev/" target="_blank" rel="noopener"><img width="100%" src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=62&duration=2200&pause=1400&color=FF6A4D&background=15171C&center=true&vCenter=true&width=1000&height=220&lines=%3CAissa+Bensadia+%2F%3E;%3CDesigner+%2F%3E;%3CMobileDeveloper+%2F%3E;%3CFullStackDeveloper+%2F%3E" alt="Aissa Bensadia: Designer, Mobile Developer, Full-Stack Developer" /></a>
 
-<img src="https://img.shields.io/badge/➤_Designer-FF6A4D?style=for-the-badge" alt="Designer" />
-<img src="https://img.shields.io/badge/➤_Mobile_Developer-FFC53D?style=for-the-badge" alt="Mobile Developer" />
-<img src="https://img.shields.io/badge/➤_Full--Stack_Developer-3DD68C?style=for-the-badge" alt="Full-Stack Developer" />
+### Designer &nbsp;/&nbsp; Mobile Developer &nbsp;/&nbsp; Full-Stack Developer
 
-<br/>
+I design it, then I build it.
 
 I build **cross-platform mobile apps** with Flutter, **full-stack web apps** with React and Node.js / Flask,<br/>
 and I do the **graphic and UI design** myself in Figma and Illustrator.<br/>
@@ -14,9 +12,9 @@ Based in Algeria 🇩🇿, always learning, open to new collaborations.
 
 <br/>
 
-<a href="https://aissa-bs.github.io/portfolio-aissa-dev/"><img height="50" src="https://img.shields.io/badge/See_my_portfolio-→-15171C?style=for-the-badge&labelColor=FF6A4D" alt="See my portfolio" /></a>
+<a href="https://aissa-bs.github.io/portfolio-aissa-dev/" target="_blank" rel="noopener"><img height="50" src="https://img.shields.io/badge/See_my_portfolio-→-15171C?style=for-the-badge&labelColor=FF6A4D" alt="See my portfolio" /></a>
 
-[Email](mailto:aissabensadia2@gmail.com) &nbsp;•&nbsp; [LinkedIn](https://dz.linkedin.com/in/aissa-bensadia-4864a8224)
+<a href="mailto:aissabensadia2@gmail.com" target="_blank" rel="noopener">Email</a> &nbsp;•&nbsp; <a href="https://dz.linkedin.com/in/aissa-bensadia-4864a8224" target="_blank" rel="noopener">LinkedIn</a>
 
 </div>
 
